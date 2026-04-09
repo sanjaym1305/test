@@ -1,0 +1,85 @@
+#title{
+    margin:0;
+    font-size:30px;
+}
+.title2{
+    margin-top:13px;
+    font-weight:400;
+}
+body{
+    font-family:'Poppins', arial;
+    margin:0;
+    animation: moveAnimation 5s ease-out infinite;
+    background: linear-gradient(135deg,#FFD595,#FFA650,#FF6600);
+    background-size: 300% 300%;
+}
+@keyframes moveAnimation{
+    0%{background-position:0% 50%;}
+    50%{background-position:75% 50%;}
+    75%{background-position:0% 75%;}
+}
+.h{
+    color:white;
+    text-align:center;
+    padding: 50px 20px;
+    background: linear-gradient(to left,#FF6600, #FFD595);
+
+}
+.box{
+    padding:25px;
+    margin: 30px auto;
+    background:white;
+    width: 90%;
+    border-radius: 20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.50);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+}
+.box:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.50);
+}
+.words{
+    line-height:1.5;
+    color:#FFA650;
+
+}
+.center{
+text-align:center;
+}
+
+
+img{
+    height:150px;
+    width: 150px;
+    object-fit:cover;
+    margin-top:10px;
+}
+
+ul{
+    padding-left: 25px;
+}
+a{
+
+    cursor:pointer;
+    text-decoration:none;
+    font-weight:400;
+    color:#FFD595;
+    transition: 0.5s;
+
+}
+
+a:hover{
+    text-decoration: underline;
+    color: #f97171
+}
+.box.center img[alt="UTPic"]{
+   
+    object-fit:cover;
+    width: 150px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    height: 150px;
+}
+
+
